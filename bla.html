@@ -1,0 +1,39 @@
+<html>
+<head>
+    <title>poop</title>
+    <style>
+        body.dark{
+            colour: white;
+            background: black;
+        }
+    button {
+        display: block;
+        margin: 5px;
+    }
+    .textEntry {
+        margin-top: 12px;
+        mmargin-bottom: 15px;
+    }
+    </style>
+</head>
+<body>
+<h1>github</h1>
+<p id="story">display html textEntry rsss</p>
+<button onclick="godark()">display</button>
+<div class="textEntry"> TYpe your name here ... IF YOU DARE
+    <input type="text"id name="name"></div>
+    <button onclick="typeandscream()"PLease></button>
+    <button onclick="finishthestory()"Pte></button>
+    <script>
+        function typeandscream(){
+            var personName = document.getElementById(" name").value;
+            alert("I told you not to do that"+ personName);
+        }
+        function godark(){
+            document.body.className = "dark";
+        }
+        function finishthestory(){
+            document.getElementById("story").innerhtml = "So I";
+        }
+</body>
+</html>
